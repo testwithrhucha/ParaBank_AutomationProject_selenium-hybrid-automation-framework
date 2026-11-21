@@ -20,6 +20,7 @@ public class BaseClass {
 	public WebDriver driver;
 	public Logger logger;
 	public Properties p;
+	boolean isUser ;
 	@BeforeClass(groups = { "Master", "Sanity", "Regression" })
 	@Parameters({"os","browser"})
 	public void setup(String os,String br) throws IOException

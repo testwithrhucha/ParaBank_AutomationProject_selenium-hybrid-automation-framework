@@ -5,7 +5,6 @@ import org.testng.annotations.Test;
 
 import PageObjects.AccountOverviewPage;
 import PageObjects.LoginPage;
-import PageObjects.RegistrationPage;
 import Utilities.DataProviders;
 import testBase.BaseClass;
 
@@ -14,7 +13,7 @@ public class Tc13_LoginTestWithDataDriven extends BaseClass {
 	@Test(dataProvider = "LoginData", dataProviderClass = DataProviders.class)
 	public void DataDriverLoginTest(String uname, String password, String exp) {
 
-		logger.info("**** Starting TC_003_LoginDDT *****");
+		logger.info("**** Starting  LoginDDT *****");
 		try {
 
 			LoginPage lp = new LoginPage(driver);

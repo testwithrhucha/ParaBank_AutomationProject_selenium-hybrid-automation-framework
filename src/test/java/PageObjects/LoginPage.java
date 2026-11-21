@@ -9,6 +9,8 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class LoginPage extends BasePage {
 
+	public boolean isUser;
+
 	public LoginPage(WebDriver driver) {
 		super(driver);
 	}
