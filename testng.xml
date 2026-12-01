@@ -9,7 +9,6 @@
 
 			<class name="TestCases.Tc15_ValidatingHomePageIcons" />
 			<!--
-				<class name="TestCases.Tc01_RegisterUser" />
             <class name="TestCases.Tc01_RegisterUser" />
 			<class name="TestCases.Tc02_validCredentials" />
 			<class name="TestCases.Tc05_OpenNewAcc" />
