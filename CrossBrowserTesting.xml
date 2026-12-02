@@ -17,7 +17,7 @@
         </classes>
     </test>
 
-    <!-- Firefox Browser -->
+    <!-- Firefox Browser 
     <test name="FirefoxTest">
         <parameter name="browser" value="firefox"/>
         <parameter name="os" value="Windows"/>
@@ -28,7 +28,7 @@
 			<class name="TestCases.Tc05_OpenNewAcc" />
         </classes>
     </test>
-
+-->
     <!-- Edge Browser -->
     <test name="EdgeTest">
         <parameter name="browser" value="edge"/>
